@@ -1,8 +1,6 @@
 # Hi I'm Adam 
 
-I'm a full stack developer.
-- 3+ years of coding experience.
-- I like building fullstack and blockchain stuff.
+Software engineer with 3+ years of experience using Rust, TypeScript, and Python. Built Web3 platforms and developer tools. Currently exploring machine learning.
 
 # Interests
 - Full-stack development
