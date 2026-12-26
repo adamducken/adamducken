@@ -4,7 +4,7 @@ Software engineer with 3+ years of experience using Rust, TypeScript, and Python
 
 I like figuring out how things work and building software to solve problems I come across. Most of my side projects start this way.
 
-# Languages
-- Rust
-- TypeScript
-- Python
+# Projects
+
+- [Excra](https://github.com/adamducken/excra) — Cargo-resolved Rust documentation for coding agents.
+- [Hevi](https://github.com/adamducken/hevi) — A Helix fork with Vim keybindings and a built-in file explorer.
